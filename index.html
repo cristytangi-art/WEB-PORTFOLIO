@@ -1,13 +1,718 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
+    <title>Cristy V. Ticano | Civil Affairs Specialist</title>
+    <!-- Tailwind CSS for responsive layout and executive styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Playfair Display for formal executive aesthetics -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for formal icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-    <h1>This is my first web page publish test</h1>
-    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#1e293b',
+                            900: '#0f172a',
+                            950: '#090e1a',
+                        },
+                        gold: {
+                            500: '#b48a3e',
+                            600: '#9a722c',
+                        },
+                        crimson: {
+                            800: '#8b1e24',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-navy-900 selection:text-white">
+
+    <!-- Top Executive Navigation Bar -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Formal Monogram & Name -->
+                <a href="#home" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 rounded-lg bg-navy-900 text-white flex items-center justify-center font-serif font-bold text-lg border border-gold-500 shadow-sm group-hover:bg-navy-800 transition">
+                        CT
+                    </div>
+                    <div>
+                        <span class="block font-serif font-bold text-navy-900 text-lg tracking-tight leading-none">Cristy V. Ticano</span>
+                        <span class="block text-xs text-slate-500 uppercase tracking-widest mt-1">Civil Affairs Specialist</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-8" aria-label="Primary Navigation">
+                    <a href="#home" class="nav-link text-sm font-medium text-navy-900 border-b-2 border-gold-500 py-1 transition">Overview</a>
+                    <a href="#about" class="nav-link text-sm font-medium text-slate-600 hover:text-navy-900 border-b-2 border-transparent py-1 transition">About</a>
+                    <a href="#skills" class="nav-link text-sm font-medium text-slate-600 hover:text-navy-900 border-b-2 border-transparent py-1 transition">Core Skills</a>
+                    <a href="#goals" class="nav-link text-sm font-medium text-slate-600 hover:text-navy-900 border-b-2 border-transparent py-1 transition">Life Goals</a>
+                    <a href="#contact" class="nav-link text-sm font-medium text-slate-600 hover:text-navy-900 border-b-2 border-transparent py-1 transition">Contact</a>
+                    <button id="open-contact-btn" class="ml-2 px-5 py-2.5 rounded-lg bg-navy-900 text-white text-sm font-medium hover:bg-navy-800 focus:ring-4 focus:ring-slate-300 transition shadow-sm">
+                        Official Inquiry
+                    </button>
+                </nav>
+
+                <!-- Mobile Menu Toggle Button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-lg text-slate-700 hover:bg-slate-100 focus:outline-none" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-navy-900 bg-slate-50">Overview</a>
+            <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-slate-600 hover:bg-slate-50">About</a>
+            <a href="#skills" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-slate-600 hover:bg-slate-50">Core Skills</a>
+            <a href="#goals" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-slate-600 hover:bg-slate-50">Life Goals</a>
+            <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-slate-600 hover:bg-slate-50">Contact</a>
+            <div class="pt-2">
+                <button id="mobile-contact-btn" class="w-full py-3 rounded-lg bg-navy-900 text-white text-base font-medium hover:bg-navy-800 transition">
+                    Official Inquiry
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Formal Hero Section -->
+    <section id="home" class="pt-32 pb-20 md:pt-40 md:pb-28 bg-gradient-to-br from-navy-950 via-navy-900 to-slate-900 text-white relative overflow-hidden">
+        <!-- Subtle Architectural Accent Lines -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-gold-500 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
+            <div class="absolute bottom-0 left-0 w-80 h-80 bg-crimson-800 rounded-full blur-3xl transform -translate-x-1/2 translate-y-1/2"></div>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Main Hero Text -->
+                <div class="lg:col-span-8 space-y-6">
+                    <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-gold-500 text-xs font-semibold uppercase tracking-widest">
+                        <span class="w-2 h-2 rounded-full bg-gold-500"></span>
+                        <span>Public Service &amp; Digital Growth</span>
+                    </div>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-tight">
+                        Cristy T. Villaluna
+                    </h1>
+
+                    <div class="space-y-1 border-l-4 border-gold-500 pl-5">
+                        <p class="text-xl sm:text-2xl font-medium text-slate-100">
+                            Civil Affairs Specialist
+                        </p>
+                        <p class="text-base sm:text-lg text-slate-300">
+                            Civil Military Operations &bull; Dedicated Government Employee
+                        </p>
+                    </div>
+
+                    <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed pt-2">
+                        Committed to excellence in public administration and civil-military coordination, while actively expanding technical competencies in modern web development, HTML, and CSS.
+                    </p>
+
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <a href="#skills" class="px-6 py-3.5 rounded-lg bg-gold-500 hover:bg-gold-600 text-white font-medium text-sm transition shadow-md flex items-center space-x-2">
+                            <span>View Competencies</span>
+                            <i class="fa-solid fa-arrow-down text-xs"></i>
+                        </a>
+                        <button id="copy-email-btn" class="px-6 py-3.5 rounded-lg bg-white/10 hover:bg-white/15 border border-white/20 text-white font-medium text-sm transition flex items-center space-x-2">
+                            <i class="fa-regular fa-envelope"></i>
+                            <span id="copy-email-text">Copy Official Contact</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Formal Credentials Summary Card -->
+                <div class="lg:col-span-4">
+                    <div class="bg-white/5 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-8 shadow-2xl space-y-6">
+                        <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                            <span class="text-xs uppercase tracking-widest text-slate-400 font-semibold">Professional Dossier</span>
+                            <i class="fa-solid fa-shield-halved text-gold-500 text-lg"></i>
+                        </div>
+                        <ul class="space-y-4 text-sm">
+                            <li class="flex items-start space-x-3">
+                                <i class="fa-solid fa-briefcase text-gold-500 mt-1"></i>
+                                <div>
+                                    <span class="block text-slate-400 text-xs uppercase">Current Role</span>
+                                    <span class="text-white font-medium">Civil Affairs Specialist</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <i class="fa-solid fa-building-columns text-gold-500 mt-1"></i>
+                                <div>
+                                    <span class="block text-slate-400 text-xs uppercase">Division</span>
+                                    <span class="text-white font-medium">Civil Military Operations</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <i class="fa-solid fa-id-badge text-gold-500 mt-1"></i>
+                                <div>
+                                    <span class="block text-slate-400 text-xs uppercase">Sector</span>
+                                    <span class="text-white font-medium">Government Employee</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <i class="fa-solid fa-code text-gold-500 mt-1"></i>
+                                <div>
+                                    <span class="block text-slate-400 text-xs uppercase">Current Focus</span>
+                                    <span class="text-white font-medium">HTML, CSS &amp; Web Portfolio Development</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formal About Section -->
+    <section id="about" class="py-20 bg-white border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <div class="lg:col-span-4">
+                    <span class="text-xs font-bold uppercase tracking-widest text-crimson-800 block mb-2">01 / Executive Summary</span>
+                    <h2 class="font-serif text-3xl font-bold text-navy-900">About Me</h2>
+                    <div class="w-16 h-1 bg-gold-500 mt-4 rounded-full"></div>
+                </div>
+
+                <div class="lg:col-span-8 space-y-6 text-slate-600 text-base sm:text-lg leading-relaxed">
+                    <p>
+                        Welcome to my official web portfolio. As a dedicated <strong class="text-navy-900 font-semibold">government employee</strong> serving as a <strong class="text-navy-900 font-semibold">Civil Affairs Specialist</strong> within <strong class="text-navy-900 font-semibold">Civil Military Operations</strong>, my daily work centers on structured communication, administrative precision, and community coordination.
+                    </p>
+                    <p>
+                        Alongside my public service responsibilities, I am actively <strong class="text-navy-900 font-semibold">learning HTML and CSS</strong> to expand my digital literacy and technical capabilities. My primary objective is to apply clean layout principles, semantic structure, and modern styling to <strong class="text-navy-900 font-semibold">build my own portfolio website</strong> from the ground up.
+                    </p>
+
+                    <!-- Highlighted Quote / Principle Box -->
+                    <div class="bg-slate-50 border-l-4 border-navy-900 p-6 rounded-r-xl mt-6">
+                        <p class="text-navy-900 font-medium italic text-base">
+                            "Continuous learning bridges disciplined administrative service with modern digital craftsmanship."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Skills Section -->
+    <section id="skills" class="py-20 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-crimson-800 block mb-2">02 / Technical &amp; Administrative</span>
+                    <h2 class="font-serif text-3xl font-bold text-navy-900">Core Skills</h2>
+                    <div class="w-16 h-1 bg-gold-500 mt-4 rounded-full"></div>
+                </div>
+                <p class="text-slate-500 text-sm mt-4 md:mt-0 max-w-md">
+                    Click any competency card below to inspect practical applications in Civil Military Operations and office administration.
+                </p>
+            </div>
+
+            <!-- Interactive Skill Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Skill 1: Microsoft Office -->
+                <div class="skill-card group bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md hover:border-navy-900 transition-all duration-300 cursor-pointer" data-skill="office">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-12 h-12 rounded-xl bg-navy-900/5 text-navy-900 flex items-center justify-center group-hover:bg-navy-900 group-hover:text-white transition">
+                            <i class="fa-solid fa-layer-group text-xl"></i>
+                        </div>
+                        <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 text-slate-600">Suite Proficiency</span>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Microsoft Office</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Comprehensive productivity suite management for operational workflows, inter-agency briefings, and administrative coordination.
+                    </p>
+                    <div class="skill-detail hidden pt-4 border-t border-slate-100 text-xs text-slate-500 space-y-1.5">
+                        <p><i class="fa-solid fa-check text-gold-600 mr-1.5"></i> Cross-application workflow integration</p>
+                        <p><i class="fa-solid fa-check text-gold-600 mr-1.5"></i> Formal briefing &amp; presentation preparation</p>
+                    </div>
+                    <div class="mt-4 text-xs font-semibold text-navy-900 flex items-center space-x-1">
+                        <span class="toggle-label">View operational details</span>
+                        <i class="fa-solid fa-chevron-down text-[10px] transition-transform duration-200"></i>
+                    </div>
+                </div>
+
+                <!-- Skill 2: Microsoft Excel -->
+                <div class="skill-card group bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md hover:border-navy-900 transition-all duration-300 cursor-pointer" data-skill="excel">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-900/10 text-emerald-800 flex items-center justify-center group-hover:bg-emerald-800 group-hover:text-white transition">
+                            <i class="fa-solid fa-table text-xl"></i>
+                        </div>
+                        <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 text-slate-600">Data &amp; Records</span>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Microsoft Excel</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Structured spreadsheet organization, accurate record tracking, logistical inventories, and clear tabular reporting.
+                    </p>
+                    <div class="skill-detail hidden pt-4 border-t border-slate-100 text-xs text-slate-500 space-y-1.5">
+                        <p><i class="fa-solid fa-check text-gold-600 mr-1.5"></i> Data organization &amp; status tracking matrices</p>
+                        <p><i class="fa-solid fa-check text-gold-600 mr-1.5"></i> Structured formulas &amp; summary tables</p>
+                    </div>
+                    <div class="mt-4 text-xs font-semibold text-navy-900 flex items-center space-x-1">
+                        <span class="toggle-label">View operational details</span>
+                        <i class="fa-solid fa-chevron-down text-[10px] transition-transform duration-200"></i>
+                    </div>
+                </div>
+
+                <!-- Skill 3: Microsoft Word -->
+                <div class="skill-card group bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md hover:border-navy-900 transition-all duration-300 cursor-pointer" data-skill="word">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-12 h-12 rounded-xl bg-blue-900/10 text-blue-900 flex items-center justify-center group-hover:bg-blue-900 group-hover:text-white transition">
+                            <i class="fa-solid fa-file-lines text-xl"></i>
+                        </div>
+                        <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 text-slate-600">Documentation</span>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Microsoft Word</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Drafting formal government correspondence, official memoranda, after-activity reports, and standardized documentation.
+                    </p>
+                    <div class="skill-detail hidden pt-4 border-t border-slate-100 text-xs text-slate-500 space-y-1.5">
+                        <p><i class="fa-solid fa-check text-gold-600 mr-1.5"></i> Official correspondence &amp; policy formatting</p>
+                        <p><i class="fa-solid fa-check text-gold-600 mr-1.5"></i> Clean typography &amp; structured reports</p>
+                    </div>
+                    <div class="mt-4 text-xs font-semibold text-navy-900 flex items-center space-x-1">
+                        <span class="toggle-label">View operational details</span>
+                        <i class="fa-solid fa-chevron-down text-[10px] transition-transform duration-200"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career & Life Goals Section -->
+    <section id="goals" class="py-20 bg-white border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-crimson-800 block mb-2">03 / Strategic Roadmap</span>
+                    <h2 class="font-serif text-3xl font-bold text-navy-900">My Life Goals</h2>
+                    <div class="w-16 h-1 bg-gold-500 mt-4 rounded-full"></div>
+                </div>
+
+                <!-- Interactive Milestone Filter Controls -->
+                <div class="flex flex-wrap gap-2" role="group" aria-label="Filter Life Goals">
+                    <button type="button" class="goal-filter-btn active px-4 py-2 rounded-lg text-xs font-semibold bg-navy-900 text-white transition shadow-sm" data-filter="all">
+                        All Milestones (3)
+                    </button>
+                    <button type="button" class="goal-filter-btn px-4 py-2 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-filter="technical">
+                        Technical Growth
+                    </button>
+                    <button type="button" class="goal-filter-btn px-4 py-2 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-filter="career">
+                        Career Excellence
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8" id="goals-grid">
+                <!-- Goal 1 -->
+                <div class="goal-card bg-slate-50 rounded-2xl p-8 border border-slate-200 relative flex flex-col justify-between transition-all duration-300" data-category="technical">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-3xl font-serif font-bold text-gold-500">01</span>
+                            <span class="goal-status-badge px-3 py-1 rounded-full text-xs font-semibold bg-navy-900 text-white">In Progress</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-navy-900 mb-3">To Learn Web Development</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Building a strong foundation in HTML, CSS, and interactive front-end principles to understand how modern web applications are structured and styled.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-slate-200 space-y-3">
+                        <div>
+                            <div class="flex justify-between text-xs font-medium text-slate-600 mb-1.5">
+                                <span>HTML &amp; CSS Fundamentals</span>
+                                <span class="goal-percent">75%</span>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-2 overflow-hidden">
+                                <div class="goal-bar bg-navy-900 h-2 rounded-full transition-all duration-500" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <button type="button" class="toggle-milestone-btn w-full py-2 px-3 rounded-lg border border-slate-300 bg-white hover:bg-slate-100 text-xs font-semibold text-navy-900 transition flex items-center justify-center space-x-1.5">
+                            <i class="fa-regular fa-circle-check text-gold-600"></i>
+                            <span>Mark Milestone Complete</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Goal 2 -->
+                <div class="goal-card bg-slate-50 rounded-2xl p-8 border border-slate-200 relative flex flex-col justify-between transition-all duration-300" data-category="career">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-3xl font-serif font-bold text-gold-500">02</span>
+                            <span class="goal-status-badge px-3 py-1 rounded-full text-xs font-semibold bg-navy-900 text-white">Continuous</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-navy-900 mb-3">To Improve My Career Skills</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Enhancing operational effectiveness in Civil Military Operations by combining administrative expertise with modern digital tools for self-improvement.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-slate-200 space-y-3">
+                        <div>
+                            <div class="flex justify-between text-xs font-medium text-slate-600 mb-1.5">
+                                <span>Professional Growth</span>
+                                <span class="goal-percent">85%</span>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-2 overflow-hidden">
+                                <div class="goal-bar bg-gold-500 h-2 rounded-full transition-all duration-500" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <button type="button" class="toggle-milestone-btn w-full py-2 px-3 rounded-lg border border-slate-300 bg-white hover:bg-slate-100 text-xs font-semibold text-navy-900 transition flex items-center justify-center space-x-1.5">
+                            <i class="fa-regular fa-circle-check text-gold-600"></i>
+                            <span>Mark Milestone Complete</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Goal 3 -->
+                <div class="goal-card bg-slate-50 rounded-2xl p-8 border border-slate-200 relative flex flex-col justify-between transition-all duration-300" data-category="technical">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-3xl font-serif font-bold text-gold-500">03</span>
+                            <span class="goal-status-badge px-3 py-1 rounded-full text-xs font-semibold bg-emerald-800 text-white">Milestone</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-navy-900 mb-3">To Build My Own Portfolio Website</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Designing, coding, and maintaining a formal, responsive personal portfolio website that accurately represents my public service and technical milestones.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-slate-200 space-y-3">
+                        <div>
+                            <div class="flex justify-between text-xs font-medium text-slate-600 mb-1.5">
+                                <span>Portfolio Launch</span>
+                                <span class="goal-percent">90%</span>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-2 overflow-hidden">
+                                <div class="goal-bar bg-emerald-800 h-2 rounded-full transition-all duration-500" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <button type="button" class="toggle-milestone-btn w-full py-2 px-3 rounded-lg border border-slate-300 bg-white hover:bg-slate-100 text-xs font-semibold text-navy-900 transition flex items-center justify-center space-x-1.5">
+                            <i class="fa-regular fa-circle-check text-gold-600"></i>
+                            <span>Mark Milestone Complete</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formal Contact & Correspondence Section -->
+    <section id="contact" class="py-20 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-navy-900 rounded-3xl p-8 sm:p-12 lg:p-16 text-white shadow-xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-72 h-72 bg-gold-500/10 rounded-full blur-3xl transform translate-x-1/3 -translate-y-1/3 pointer-events-none"></div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
+                    <div class="lg:col-span-7 space-y-4">
+                        <span class="text-xs font-bold uppercase tracking-widest text-gold-500 block">04 / Correspondence</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">Formal Contact &amp; Inquiries</h2>
+                        <p class="text-slate-300 text-base leading-relaxed max-w-xl">
+                            For official communications regarding Civil Affairs, Civil Military Operations coordination, or professional web development feedback, please initiate a direct correspondence message.
+                        </p>
+                        <div class="pt-2 flex flex-wrap gap-6 text-sm text-slate-300">
+                            <div class="flex items-center space-x-2.5">
+                                <i class="fa-solid fa-building-shield text-gold-500"></i>
+                                <span>Civil Military Operations</span>
+                            </div>
+                            <div class="flex items-center space-x-2.5">
+                                <i class="fa-solid fa-envelope-open-text text-gold-500"></i>
+                                <span>cristy.ticano@cmo-portfolio.gov.ph</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-4 justify-end">
+                        <button type="button" id="section-open-contact-btn" class="w-full py-4 px-6 rounded-xl bg-gold-500 hover:bg-gold-600 text-white font-semibold text-sm transition shadow-lg flex items-center justify-center space-x-2">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Compose Official Message</span>
+                        </button>
+                        <button type="button" id="section-copy-email-btn" class="w-full py-4 px-6 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-medium text-sm transition flex items-center justify-center space-x-2">
+                            <i class="fa-regular fa-copy"></i>
+                            <span>Copy Official Email Address</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formal Footer -->
+    <footer class="bg-navy-950 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-6">
+            <div class="text-center sm:text-left">
+                <p class="font-serif text-white font-bold text-lg">Cristy V. Ticano</p>
+                <p class="text-xs text-slate-400 mt-1">Civil Affairs Specialist &bull; Civil Military Operations</p>
+            </div>
+            <div class="flex items-center space-x-6 text-sm">
+                <a href="#home" class="hover:text-white transition">Top</a>
+                <a href="#about" class="hover:text-white transition">About</a>
+                <a href="#skills" class="hover:text-white transition">Skills</a>
+                <a href="#goals" class="hover:text-white transition">Goals</a>
+            </div>
+            <p class="text-xs text-slate-500">
+                &copy; <span id="current-year"></span> Cristy V. Ticano. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Professional Inquiry Modal (Replaces alert() with clean UI) -->
+    <div id="contact-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/70 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative transform transition-all">
+            <button id="close-modal-btn" class="absolute top-5 right-5 text-slate-400 hover:text-navy-900 p-2 rounded-lg" aria-label="Close Modal">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <div class="mb-6">
+                <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Correspondence</span>
+                <h3 id="modal-title" class="font-serif text-2xl font-bold text-navy-900 mt-1">Send an Official Message</h3>
+                <p class="text-sm text-slate-500 mt-1">Direct message for Cristy V. Ticano regarding civil affairs or web development.</p>
+            </div>
+
+            <form id="inquiry-form" class="space-y-4">
+                <div>
+                    <label for="sender-name" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Full Name</label>
+                    <input type="text" id="sender-name" required placeholder="e.g., Juan Dela Cruz" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-navy-900 focus:ring-2 focus:ring-navy-900/10">
+                </div>
+                <div>
+                    <label for="sender-email" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Email Address</label>
+                    <input type="email" id="sender-email" required placeholder="name@organization.gov.ph" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-navy-900 focus:ring-2 focus:ring-navy-900/10">
+                </div>
+                <div>
+                    <label for="sender-message" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Message</label>
+                    <textarea id="sender-message" rows="3" required placeholder="Enter your formal inquiry..." class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-navy-900 focus:ring-2 focus:ring-navy-900/10"></textarea>
+                </div>
+                <button type="submit" class="w-full py-3 rounded-lg bg-navy-900 hover:bg-navy-800 text-white font-medium text-sm transition shadow-sm">
+                    Transmit Message
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Subtle Toast Notification Banner -->
+    <div id="toast-notification" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 bg-navy-900 text-white px-5 py-3.5 rounded-xl shadow-xl border border-gold-500/40 flex items-center space-x-3 text-sm">
+        <i class="fa-solid fa-circle-check text-gold-500"></i>
+        <span id="toast-message">Action completed.</span>
+    </div>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Set Dynamic Copyright Year
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // 2. Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            mobileNavLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // 3. Active Section Highlighting on Scroll
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            function updateActiveNav() {
+                const scrollPosition = window.scrollY + 140;
+
+                sections.forEach(section => {
+                    const top = section.offsetTop;
+                    const height = section.offsetHeight;
+                    const id = section.getAttribute('id');
+
+                    if (scrollPosition >= top && scrollPosition < top + height) {
+                        navLinks.forEach(link => {
+                            link.classList.remove('text-navy-900', 'border-gold-500');
+                            link.classList.add('text-slate-600', 'border-transparent');
+                            if (link.getAttribute('href') === `#${id}`) {
+                                link.classList.add('text-navy-900', 'border-gold-500');
+                                link.classList.remove('text-slate-600', 'border-transparent');
+                            }
+                        });
+                    }
+                });
+            }
+
+            window.addEventListener('scroll', updateActiveNav);
+
+            // 4. Interactive Skill Cards Expand/Collapse
+            const skillCards = document.querySelectorAll('.skill-card');
+            skillCards.forEach(card => {
+                card.addEventListener('click', () => {
+                    const detail = card.querySelector('.skill-detail');
+                    const label = card.querySelector('.toggle-label');
+                    const icon = card.querySelector('.fa-chevron-down');
+
+                    const isHidden = detail.classList.contains('hidden');
+                    if (isHidden) {
+                        detail.classList.remove('hidden');
+                        label.textContent = 'Hide operational details';
+                        icon.style.transform = 'rotate(180deg)';
+                    } else {
+                        detail.classList.add('hidden');
+                        label.textContent = 'View operational details';
+                        icon.style.transform = 'rotate(0deg)';
+                    }
+                });
+            });
+
+            // 5. Toast Notification Helper
+            const toast = document.getElementById('toast-notification');
+            const toastMessage = document.getElementById('toast-message');
+            let toastTimeout;
+
+            function showToast(message) {
+                toastMessage.textContent = message;
+                toast.classList.remove('translate-y-24', 'opacity-0');
+                clearTimeout(toastTimeout);
+                toastTimeout = setTimeout(() => {
+                    toast.classList.add('translate-y-24', 'opacity-0');
+                }, 3200);
+            }
+
+            // 6. Copy Contact Email with Fallback
+            const copyEmailBtn = document.getElementById('copy-email-btn');
+            const copyEmailText = document.getElementById('copy-email-text');
+            const sectionCopyEmailBtn = document.getElementById('section-copy-email-btn');
+
+            function copyOfficialEmail(feedbackSpan) {
+                const officialEmail = 'cristy.ticano@cmo-portfolio.gov.ph';
+                const tempInput = document.createElement('input');
+                tempInput.value = officialEmail;
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                try {
+                    document.execCommand('copy');
+                    if (feedbackSpan) {
+                        feedbackSpan.textContent = 'Contact Copied';
+                        setTimeout(() => {
+                            feedbackSpan.textContent = 'Copy Official Contact';
+                        }, 2500);
+                    }
+                    showToast(`Copied: ${officialEmail}`);
+                } catch (err) {
+                    showToast('Contact: ' + officialEmail);
+                }
+                document.body.removeChild(tempInput);
+            }
+
+            copyEmailBtn.addEventListener('click', () => copyOfficialEmail(copyEmailText));
+            sectionCopyEmailBtn.addEventListener('click', () => copyOfficialEmail(null));
+
+            // 7. Interactive Life Goals Filtering & Milestone Tracking
+            const filterButtons = document.querySelectorAll('.goal-filter-btn');
+            const goalCards = document.querySelectorAll('.goal-card');
+
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const filter = btn.getAttribute('data-filter');
+
+                    filterButtons.forEach(b => {
+                        b.classList.remove('bg-navy-900', 'text-white', 'shadow-sm');
+                        b.classList.add('bg-slate-100', 'text-slate-700');
+                    });
+                    btn.classList.add('bg-navy-900', 'text-white', 'shadow-sm');
+                    btn.classList.remove('bg-slate-100', 'text-slate-700');
+
+                    goalCards.forEach(card => {
+                        const category = card.getAttribute('data-category');
+                        if (filter === 'all' || category === filter) {
+                            card.classList.remove('hidden');
+                        } else {
+                            card.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+
+            const milestoneButtons = document.querySelectorAll('.toggle-milestone-btn');
+            milestoneButtons.forEach(btn => {
+                const card = btn.closest('.goal-card');
+                const bar = card.querySelector('.goal-bar');
+                const percentLabel = card.querySelector('.goal-percent');
+                const badge = card.querySelector('.goal-status-badge');
+                const initialWidth = bar.style.width;
+                const initialPercent = percentLabel.textContent;
+                const initialBadgeText = badge.textContent;
+                let completed = false;
+
+                btn.addEventListener('click', () => {
+                    completed = !completed;
+                    if (completed) {
+                        bar.style.width = '100%';
+                        percentLabel.textContent = '100%';
+                        badge.textContent = 'Achieved';
+                        badge.className = 'goal-status-badge px-3 py-1 rounded-full text-xs font-semibold bg-emerald-800 text-white';
+                        btn.innerHTML = '<i class="fa-solid fa-rotate-left text-slate-500"></i><span>Reset Milestone Status</span>';
+                        showToast('Milestone marked as achieved.');
+                    } else {
+                        bar.style.width = initialWidth;
+                        percentLabel.textContent = initialPercent;
+                        badge.textContent = initialBadgeText;
+                        badge.className = 'goal-status-badge px-3 py-1 rounded-full text-xs font-semibold bg-navy-900 text-white';
+                        btn.innerHTML = '<i class="fa-regular fa-circle-check text-gold-600"></i><span>Mark Milestone Complete</span>';
+                    }
+                });
+            });
+
+            // 8. Official Inquiry Modal Interactions
+            const contactModal = document.getElementById('contact-modal');
+            const openContactBtn = document.getElementById('open-contact-btn');
+            const mobileContactBtn = document.getElementById('mobile-contact-btn');
+            const sectionOpenContactBtn = document.getElementById('section-open-contact-btn');
+            const closeModalBtn = document.getElementById('close-modal-btn');
+            const inquiryForm = document.getElementById('inquiry-form');
+
+            function openModal() {
+                contactModal.classList.remove('hidden');
+                contactModal.classList.add('flex');
+                mobileMenu.classList.add('hidden');
+            }
+
+            function closeModal() {
+                contactModal.classList.add('hidden');
+                contactModal.classList.remove('flex');
+            }
+
+            openContactBtn.addEventListener('click', openModal);
+            mobileContactBtn.addEventListener('click', openModal);
+            sectionOpenContactBtn.addEventListener('click', openModal);
+            closeModalBtn.addEventListener('click', closeModal);
+
+            contactModal.addEventListener('click', (e) => {
+                if (e.target === contactModal) {
+                    closeModal();
+                }
+            });
+
+            inquiryForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const senderName = document.getElementById('sender-name').value.trim();
+                closeModal();
+                inquiryForm.reset();
+                showToast(`Thank you, ${senderName}. Your correspondence has been recorded.`);
+            });
+        });
+    </script>
 </body>
 </html>
